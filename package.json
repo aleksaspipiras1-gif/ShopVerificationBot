@@ -1,0 +1,13 @@
+
+{
+  "name": "shop-verification-bot",
+  "version": "1.0.0",
+  "description": "Discord shop verification bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
